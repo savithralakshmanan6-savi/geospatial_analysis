@@ -1,0 +1,4 @@
+city,lat,lon,sales_k,stores,sales_per_store
+Charlotte,35.23,-80.84,800,0,800.0
+Nashville,36.16,-86.78,750,0,750.0
+Houston,29.76,-95.37,1450,1,725.0
